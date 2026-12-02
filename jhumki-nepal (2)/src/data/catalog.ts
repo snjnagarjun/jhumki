@@ -9,8 +9,8 @@ export const STORE_IMAGES = {
   accessories: '/src/assets/images/product_accessories_pashmina_1796208314292.jpg',
 } as const;
 
-export const WHATSAPP_NUMBER = '9779801122334';
-export const WHATSAPP_DISPLAY = '+977 980-1122334';
+export const WHATSAPP_NUMBER = '9779767856783';
+export const WHATSAPP_DISPLAY = '+977 976-7856783';
 export const STORE_EMAIL = 'namaste@jhumkinepal.com';
 export const STORE_ADDRESS = 'Jhamsikhel Road, Ward 3, Lalitpur, Kathmandu Valley, Nepal';
 export const FREE_DELIVERY_THRESHOLD_NPR = 5000;
