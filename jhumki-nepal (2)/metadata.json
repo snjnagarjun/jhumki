@@ -1,0 +1,6 @@
+{
+  "name": "Jhumki Nepal",
+  "description": "Online fashion boutique in Nepal offering women's clothing, handcrafted jewellery, bags, footwear, and accessories with nationwide delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
